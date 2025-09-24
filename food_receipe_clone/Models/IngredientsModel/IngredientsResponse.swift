@@ -10,5 +10,5 @@ import Foundation
 struct IngredientsResponse: Identifiable{
     var id = UUID()
     var imagesUrls: [String]
-    var keyValure: [String: String]
+    var keyValue: [String: String]
 }
